@@ -21,8 +21,8 @@ importers:
         specifier: 4.4.0
         version: 4.4.0
       hono:
-        specifier: 4.13.27
-        version: 4.13.27
+        specifier: 4.13.28
+        version: 4.13.28
       naive-ui:
         specifier: 2.44.1
         version: 2.44.1(vue@3.5.47(typescript@5.9.3))
@@ -1568,8 +1568,8 @@ packages:
     resolution: {integrity: sha512-nbfWpyRMcMrPMmDwJB+dhX/eiaPKtc2RB+0QZskqJ3WjRA/FDS0e9hZrx8EC/lbEv8gXy98FcDbNa/dspAaJMg==}
     engines: {node: '>=12.0.0'}
 
-  hono@4.13.27:
-    resolution: {integrity: sha512-5C6wX4P3eIpQpE7bLNu5ED904q9OrKPP4DkXBlu/PAW20332ttTi/bbZF9j5PC60g7jkSxe6BOzkB6XLciq2mQ==}
+  hono@4.13.28:
+    resolution: {integrity: sha512-LasKPaq2ZPkVTAOZj374th7lD1UXJx3Pl6dBmGzMi1KAoLd9JIiRABP8mlA3oKKF5JQmVD3EtBMUjVY6CtCwtw==}
     engines: {node: '>=16.9.0'}
 
   hookable@5.5.3:
@@ -4145,7 +4145,7 @@ snapshots:
 
   highlight.js@11.12.0: {}
 
-  hono@4.13.27: {}
+  hono@4.13.28: {}
 
   hookable@5.5.3: {}
 
